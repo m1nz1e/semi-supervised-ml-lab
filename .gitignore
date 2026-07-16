@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Models
+models/*.pt
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
